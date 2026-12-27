@@ -7,5 +7,6 @@ test('SauceDemo', async ({ loginPage}) => {
     user.user6.name,
     user.password
   );
+  
 
 })
